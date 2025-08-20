@@ -1,0 +1,40 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Saurabh",
+      "place": "Hamirpur",
+      "phone": "9555669771"
+    },
+    {
+      "id": "2",
+      "name": "Vikas",
+      "place": "Calicut",
+      "phone": "87534677"
+    },
+    {
+      "id": "3",
+      "name": "Chandrabhan",
+      "place": "Ambedkar nagar",
+      "phone": "9756356464"
+    },
+    {
+      "id": "4",
+      "name": "Arnav",
+      "place": "Dhanukara",
+      "phone": "4578356623"
+    },
+    {
+      "id": "5",
+      "name": "Rajkumar",
+      "place": "Lucknow",
+      "phone": "345679385"
+    },
+    {
+      "id": "8",
+      "name": "saurabh",
+      "place": "iitf6789",
+      "phone": "34568"
+    }
+  ]
+}
